@@ -518,3 +518,7 @@ Worker 版少一道 `mihomo -t` 校验——Actions 里会真的下载 mihomo �
 确保推出去的配置能用，Worker 里做不到。
 
 换来的是自动更新和一个随时可用的 URL。
+
+## 许可
+
+本项目采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 许可：对除 Anthropic 及其模型与爬虫以外的所有人按 MIT 条款开放。
